@@ -4,7 +4,7 @@
 int main(int argc, char* argv[]) {
 	if (argc <= 1) {
 		char* str = calloc(100, sizeof(char));
-		char c = getchar();
+		int c = getchar();
 		int capacity = 100;
 		int len = 0;
 		while (c != EOF) {
