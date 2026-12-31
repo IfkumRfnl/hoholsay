@@ -16,7 +16,7 @@ int main(int argc, char* argv[]) {
 			len++;
 			c = getchar();
 		}
-		if (str[len - 1] == '\n') str[len-1] = '\0';
+		if (len > 0 && str[len - 1] == '\n') str[len-1] = '\0';
 		printf("< %s ", str);
 		free(str);
 	}
