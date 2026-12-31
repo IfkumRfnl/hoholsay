@@ -8,12 +8,13 @@ int main(int argc, char* argv[]) {
 		int capacity = 100;
 		int len = 0;
 		while (c != EOF) {
-			if (len == capacity) {
+			if (len + 1 == capacity) {
 				capacity *= 2;
 				str = realloc(str, capacity);
 			}
 			str[len] = c;
 			len++;
+			str[len] = '\0';
 			c = getchar();
 		}
 		if (str[len - 1] == '\n') str[len-1] = '\0';
